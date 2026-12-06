@@ -1,5 +1,5 @@
 program rn
-		  
+		
 		  real*8 dt, t0, m0, q, f, sh, sb, sb0, sp, rp
 		  real*8 km1, km2, km3, km4, m_tmp
 		  integer i, k, N
