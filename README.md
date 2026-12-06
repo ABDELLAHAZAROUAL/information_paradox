@@ -17,7 +17,7 @@ This repository contains the numerical simulations and visualization notebooks a
 │   ├── random_page/
 │   │   ├── random_page.f90          # Fortran simulation of random quantum subsystems (Page's formula)
 │   │   └── random_page.txt          # Generated numerical output dataset
-│   └── rn/
+│   └── RN_Charged_BH/
 │       ├── rn.f90                   # Fortran simulation for charged (Reissner-Nordström) black holes
 │       └── rnq*.txt                 # Generated numerical output datasets for different charge ratios
 ├── information_paradox_simulation.ipynb   # Jupyter Notebook for data analysis and figure generation
