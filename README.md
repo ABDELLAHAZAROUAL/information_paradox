@@ -1,6 +1,6 @@
 # Analytical and Numerical Descriptions of Black Hole Information Paradox
 
-This repository contains the numerical simulations and visualization notebooks accompanying the work *"Analytical and Numerical Descriptions of Black Hole Information Paradox"* (**Equipe Sciences de la Matière et du Rayonnement - ESMaR**, Faculty of Sciences, Mohammed V University in Rabat).
+This repository contains the numerical simulations and visualization notebooks accompanying the work *"Analytical and Numerical Descriptions of Black Hole Information Paradox"*.
 
 ## Repository Structure
 
