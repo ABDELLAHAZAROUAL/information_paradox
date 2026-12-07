@@ -1,4 +1,4 @@
-program random_page
+  program random_page
 
     integer k, m, n, d, big, i, j, l, s, info
     real*8 pi, u1, u2, r, s_val, s_sum, s_page, tr
