@@ -21,4 +21,6 @@ This repository contains the numerical simulations and visualization notebooks a
 │       ├── rn.f90                   # Fortran simulation for charged (Reissner-Nordström) black holes
 │       └── rnq*.txt                 # Generated numerical output datasets for different charge ratios
 ├── information_paradox_simulation.ipynb   # Jupyter Notebook for data analysis and figure generation
+├── information_paradox.pdf
+
 └── README.md
